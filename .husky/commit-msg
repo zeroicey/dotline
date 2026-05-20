@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+
+export PATH="$HOME/.bun/bin:$PATH"
+
+bunx --bun commitlint --edit "$1"
